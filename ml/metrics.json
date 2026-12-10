@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Productivity Score (0-100)",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.9395,
+  "mae": 3.42,
+  "rmse": 4.11,
+  "features": [
+    {
+      "name": "workload_percent",
+      "label": "Workload Percent",
+      "type": "number",
+      "min": 20,
+      "max": 140
+    }
+  ],
+  "importances": [
+    {
+      "name": "workload_percent",
+      "label": "Workload Percent",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
